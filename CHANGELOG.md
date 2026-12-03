@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+_(no unreleased changes yet)_
+
+## [1.4.9] - 2026-12-03
+
 ### Security
 
 - **`hashicorp/terraform:1.17` was rebuilt upstream**; the pin moved from `sha256:6e9c1e647c31…` to `sha256:6d6999dfef9c…`. Same version, same tag, a rebuilt binary — the one that formats, validates and lints this configuration.
@@ -217,7 +221,8 @@ First semver release. Brings this configuration to the fleet standard.
   created, what must be changed before the first apply, and what CI
   does and does not prove.
 
-[Unreleased]: https://github.com/heyvaldemar/amazon-eks-cluster-pipeline-terraform/compare/v1.4.8...HEAD
+[Unreleased]: https://github.com/heyvaldemar/amazon-eks-cluster-pipeline-terraform/compare/v1.4.9...HEAD
+[1.4.9]: https://github.com/heyvaldemar/amazon-eks-cluster-pipeline-terraform/compare/v1.4.8...v1.4.9
 [1.4.8]: https://github.com/heyvaldemar/amazon-eks-cluster-pipeline-terraform/compare/v1.4.7...v1.4.8
 [1.4.7]: https://github.com/heyvaldemar/amazon-eks-cluster-pipeline-terraform/compare/v1.4.6...v1.4.7
 [1.4.6]: https://github.com/heyvaldemar/amazon-eks-cluster-pipeline-terraform/compare/v1.4.5...v1.4.6
